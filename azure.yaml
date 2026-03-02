@@ -1,0 +1,17 @@
+name: demo-prototype
+metadata:
+  template: demo-prototype@0.0.1
+
+services:
+  api:
+    project: ./src/api
+    host: containerapp
+    language: js
+  web:
+    project: ./src/web
+    host: staticwebapp
+    language: js
+
+infra:
+  provider: bicep
+  path: ./infra
